@@ -36,3 +36,9 @@
     transform: rotate(360deg);
   }
 }
+body {
+  background: #1c120d;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+

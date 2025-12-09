@@ -1,0 +1,186 @@
+/* Signup page shared styles (merge or replace) */
+
+/* Page background */
+.signup-page {
+  height: 100vh;
+  background: #3b2f27;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.signup-card {
+  width: 420px;
+  background: #1c120b;
+  padding: 36px 32px 32px;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Profile circle wrapper */
+.profile-circle-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.profile-circle {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: #2a2118;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  border: 3px solid rgba(255, 140, 0, 0.12);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-circle:hover {
+  border-color: rgba(255, 140, 0, 0.4);
+  transform: scale(1.05);
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-placeholder {
+  color: #ff8c00;
+  font-size: 36px;
+}
+
+/* Title and subtitle */
+.signup-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.signup-subtitle {
+  color: #c8c8c8;
+  margin: 0 0 22px 0;
+  font-size: 13.5px;
+}
+
+/* Name Row */
+.input-row {
+  display: flex;
+  gap: 12px;
+}
+
+/* Input Fields */
+.form-group {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  color: #c4c4c4;
+  font-size: 13px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="file"] {
+  width: 100%;
+  margin-top: 0;
+  padding: 12px;
+  background: #0d0d0d;
+  color: white;
+  border-radius: 6px;
+  border: 1px solid #3a2f29;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ff8c00;
+}
+
+/* password input wrapper */
+.password-input-wrap {
+  position: relative;
+}
+
+.password-input-wrap input {
+  padding-right: 44px; /* space for eye button */
+}
+
+/* eye button */
+/* Password input container */
+.password-input-container {
+  position: relative;
+  width: 100%;
+}
+
+/* Eye icon placed inside input field (right side) */
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+  font-size: 18px;
+  color: #bbb;
+}
+
+.eye-icon:hover {
+  color: white;
+}
+
+
+/* inline input error */
+.input-error {
+  color: #ff8c00;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+/* Button */
+.signup-btn {
+  width: 100%;
+  margin-top: 8px;
+  padding: 13px;
+  background: #ff8c00;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.signup-btn[disabled],
+.signup-btn[aria-busy="true"] {
+  opacity: 0.7;
+  cursor: default;
+}
+
+/* small responsive tweak */
+@media (max-width: 480px) {
+  .signup-card {
+    width: 92%;
+    padding: 24px;
+  }
+  .profile-circle {
+    width: 80px;
+    height: 80px;
+  }
+}

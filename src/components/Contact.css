@@ -1,0 +1,36 @@
+.contact-card {
+  background: #3a261a;
+  padding: 40px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  margin: 40px auto;
+  width: 80%;
+}
+
+.contact-left {
+  color: white;
+  width: 40%;
+}
+
+.contact-form {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+}
+
+.contact-form button {
+  background: #ff8c00;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+}

@@ -1,0 +1,153 @@
+/* Background */
+.login-page {
+  height: 100vh;
+  background: #3b2f27;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.login-card {
+  width: 420px;
+  background: #1c120b;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+
+/* Title */
+.login-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.login-subtitle {
+  color: #c8c8c8;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+/* Input Fields */
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  color: #c4c4c4;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px;
+  background: #0d0d0d;
+  color: white;
+  border-radius: 6px;
+  border: 1px solid #3a2f29;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ff8c00;
+}
+
+/* Forgot Password */
+.forgot-text {
+  text-align: right;
+  font-size: 13px;
+  color: #ff8c00;
+  cursor: pointer;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 13px;
+  background: #ff8c00;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-btn:hover {
+  background: #e07a00;
+}
+
+/* Google Button */
+.google-btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px;
+  background: white;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.google-btn img {
+  width: 20px;
+}
+
+.google-btn:hover {
+  background: #f2f2f2;
+}
+
+/* Signup Redirect */
+.signup-text {
+  margin-top: 18px;
+  color: #bbbbbb;
+  font-size: 14px;
+}
+
+.signup-text span {
+  color: #ff8c00;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Password Wrapper */
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 40px; /* space for the eye icon */
+}
+
+/* Eye Icon */
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #ff8c00;
+  user-select: none;
+}
+
+.eye-icon:hover {
+  opacity: 0.7;
+}
+

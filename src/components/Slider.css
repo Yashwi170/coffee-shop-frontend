@@ -1,0 +1,20 @@
+.slider-container {
+  width: 100%;
+  overflow: hidden;
+  background: #2b1f17;
+  padding: 20px 0;
+}
+
+.slider {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  will-change: transform;
+}
+
+.slider img {
+  width: 250px;
+  height: 250px;
+  border-radius: 12px;
+  object-fit: cover;
+}

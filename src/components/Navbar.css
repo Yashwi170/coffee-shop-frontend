@@ -1,0 +1,60 @@
+.navbar {
+  background: #1f150f;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #ffb44a;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-buttons button {
+  padding: 12px 35px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+  color: white;
+  transition: all 0.3s ease;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  outline: none;
+  width: 130px;
+}
+
+.login-btn {
+  background: #ff8c42;
+  border: none;
+  color: white;
+  margin: 7px 5px;
+ 
+}
+
+.login-btn:hover {
+  background: #ff7700;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(255, 140, 66, 0.3);
+}
+
+.signup-btn {
+  background: #ff8c42;
+  border: none;
+  color: white;
+  margin: 7px 5px;
+}
+
+.signup-btn:hover {
+  background: #ff7700;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(255, 140, 66, 0.3);
+}
